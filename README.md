@@ -15,8 +15,12 @@ endorsed by, or sponsored by Progressive Insurance**.
 ├── index.html                 Home / landing page
 ├── payment-methods.html       Comprehensive comparison of all payment methods
 ├── pay-without-login.html     Quick Bill Pay ("Quick Pay") deep guide
-├── one-time-payment.html      One-time payment strategy + cost calculator
-├── grace-periods.html         Grace period & late payment policy guide
+├── progressive-bill-pay/
+│   └── index.html             Standalone Progressive bill-pay guide
+├── progressive-bill-pay.md    Markdown version of the bill-pay guide
+├── llms.txt                   Human-readable crawler site map
+├── one-time-payment.html      One-time payment and paid-in-full options
+├── grace-periods.html         Missed payments and policy-specific grace terms
 ├── claims-and-payments.html   Claims & payment integration guide
 ├── about-us.html              Company / authority (EEAT) page
 ├── contact-us.html            Contact & feedback page
@@ -26,8 +30,8 @@ endorsed by, or sponsored by Progressive Insurance**.
 ├── robots.txt                 Crawler directives
 ├── sitemap.xml                XML sitemap for all pages
 ├── css/style.css              Shared stylesheet (mobile-first, dark mode)
-├── js/main.js                 Shared behavior (nav, dark mode, calculator,
-│                               decision tree, grace checker, tables, forms)
+├── js/main.js                 Shared behavior (nav, dark mode, decision tree,
+│                               sortable tables, and forms)
 ├── images/logo.svg            Billmat LLC logo
 └── favicon.svg                Site favicon
 ```
@@ -38,11 +42,9 @@ endorsed by, or sponsored by Progressive Insurance**.
   hamburger nav below 1040px and touch-friendly (44px+) controls.
 - **Dark mode** toggle, persisted via `localStorage` and defaulting to the
   visitor's OS preference.
-- **Interactive tools**, all implemented in dependency-free JavaScript:
-  - 12-month payment cost calculator (`one-time-payment.html`)
-  - "Which payment method is best for you?" decision tree
+- **Interactive behavior**, implemented in dependency-free JavaScript:
+  - Payment-method decision tree
     (`payment-methods.html`)
-  - State grace-period checker (`grace-periods.html`)
   - Sortable comparison tables (any `<table data-sortable>`)
   - FAQ accordions using native `<details>`/`<summary>`
 - **SEO**: unique title/meta description per page, self-referencing
@@ -103,9 +105,9 @@ modification.
 
 ## Disclaimer
 
-All payment, discount, fee, and grace-period figures on this site are
-illustrative and based on publicly available 2026 information. They can
-vary by state, policy, and underwriting company. Always confirm
-specifics directly with Progressive Insurance at 1-800-776-4737 or
-through the official Progressive website/app before making financial
-decisions.
+Online and automated phone payments are stated to post immediately;
+mailed payments use the postmark date. Fee amounts, discounts, and late
+payment terms can vary by state, policy, and payment method. Check your
+declaration page and confirm account-specific terms through Progressive's
+official website or contact options. Automated payment is available at
+1-800-776-4737; live billing support is at (878) 255-0121.

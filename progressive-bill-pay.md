@@ -48,9 +48,9 @@ Phone payments post immediately, though the bank or card statement may update la
 
 ## Progressive Bill Pay Phone Number
 
-The Progressive automated bill-payment phone number is 1-800-776-4737. The automated service is available 24/7 and accepts debit card, credit card, or checking account payments. Use the published number or the phone number on your bill, and verify that the automated system confirms your payment before relying on the transaction as complete.
+The Progressive automated bill-payment phone number is 1-800-776-4737. The automated service is available 24/7 and accepts debit card, credit card, or checking account payments. Live billing support is available at (878) 255-0121. Verify that the automated system confirms payment before relying on the transaction as complete.
 
-For a payment, call [1-800-776-4737](tel:18007764737). The automated line is distinct from an online account sign-in and can be used without entering a web password. Keep the policy number, billing details, and payment information nearby so that you can respond to the prompts accurately.
+For automated payment, call [1-800-776-4737](tel:18007764737). For live billing support, call [(878) 255-0121](tel:18782550121). Keep the policy number and bill details nearby when calling.
 
 For coverage or billing questions, use [Progressive’s official contact options](https://www.progressive.com/contact-us/). Do not share payment details with an unsolicited caller.
 
@@ -188,7 +188,7 @@ Keep the date, amount, method, and confirmation number securely. If the account 
 
 ## Progressive Billing Contact Options
 
-For automated bill payment, call Progressive at 1-800-776-4737; the automated line is available 24/7. For account questions, use the official website, sign-in page, mobile app, or Progressive’s contact page. Billmat LLC cannot access a policy, take a payment, or resolve account-specific billing issues directly.
+For automated bill payment, call Progressive at 1-800-776-4737; the automated line is available 24/7. For live billing support, call (878) 255-0121. For other account questions, use the official website, sign-in page, mobile app, or Progressive’s contact page. Billmat LLC cannot access a policy, take a payment, or resolve account-specific billing issues directly.
 
 - [Manage a Progressive policy and reach bill-payment options](https://www.progressive.com/manage-policy/).
 
@@ -196,7 +196,7 @@ For automated bill payment, call Progressive at 1-800-776-4737; the automated li
 
 - [Find official Progressive customer-service contact options](https://www.progressive.com/contact-us/).
 
-- Call [1-800-776-4737](tel:18007764737) for automated payment service.
+- Call [1-800-776-4737](tel:18007764737) for automated payment, or [(878) 255-0121](tel:18782550121) for live billing support.
 
 Never send passwords, security codes, or payment credentials to this publisher. For corrections, visit our [Billmat content contact page](./contact-us.html). Read about [Billmat LLC’s editorial approach](./about-us.html).
 
@@ -210,7 +210,7 @@ Yes. Progressive guest payment is available at progressive.com with the policy n
 
 ### What Is The Phone Number?
 
-The automated Progressive payment phone number is 1-800-776-4737. The line is available 24/7 and accepts debit card, credit card, and checking account.
+Automated payment is available 24/7 at 1-800-776-4737 and accepts debit card, credit card, and checking account. Live billing support is available at (878) 255-0121.
 
 ### Does Progressive Charge A Card Fee?
 
@@ -256,7 +256,7 @@ Billmat LLC is an independent publisher, not affiliated with or endorsed by Prog
 
 © 2026 Billmat LLC. Progressive® is a registered trademark of Progressive Casualty Insurance Company. This independent guide is not affiliated with Progressive.
 
-## Site Links
+**Site Links**
 
 - [About Billmat LLC](/progressivequickpay/about/)
 - [Contact the publisher](/progressivequickpay/contact/)
