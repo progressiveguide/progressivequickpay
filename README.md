@@ -1,4 +1,4 @@
-# Billy — Progressive Insurance Payment Guides
+# Billmat — Progressive Insurance Payment Guides
 
 A static, multi-page website covering Progressive Insurance payment methods,
 grace periods, one-time payments, and claims/billing interactions. Built with
